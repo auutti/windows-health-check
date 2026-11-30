@@ -15,7 +15,7 @@
         "Bereich":  "Updates",
         "Pruefung":  "Letztes Windows-Update",
         "Status":  "OK",
-        "Detail":  "KB5131079 vor 11 Tagen installiert"
+        "Detail":  "KB5131079 vor 18 Tagen installiert"
     },
     {
         "Bereich":  "Updates",
@@ -27,19 +27,19 @@
         "Bereich":  "Speicher",
         "Pruefung":  "Laufwerk C:",
         "Status":  "OK",
-        "Detail":  "20 % frei (30 GB)"
+        "Detail":  "17.5 % frei (26.3 GB)"
     },
     {
         "Bereich":  "Speicher",
         "Pruefung":  "Laufwerk D:",
         "Status":  "OK",
-        "Detail":  "98 % frei (147 GB)"
+        "Detail":  "99.9 % frei (219.9 GB)"
     },
     {
         "Bereich":  "Speicher",
         "Pruefung":  "Arbeitsspeicher",
         "Status":  "OK",
-        "Detail":  "83.7 % frei von 16 GB"
+        "Detail":  "84.2 % frei von 16 GB"
     },
     {
         "Bereich":  "Backup",
@@ -81,18 +81,18 @@
         "Bereich":  "Sicherheit",
         "Pruefung":  "Lokale Administratoren",
         "Status":  "INFO",
-        "Detail":  "1: runnervmbpeip\\runneradmin"
+        "Detail":  "1: runnervmop6rv\\runneradmin"
     },
     {
         "Bereich":  "Dienste",
         "Pruefung":  "Automatische Dienste",
-        "Status":  "WARNUNG",
-        "Detail":  "6 gestoppt: DPS, MSDTC, StorSvc, UALSVC, UsoSvc"
+        "Status":  "OK",
+        "Detail":  "Alle automatischen Dienste laufen"
     },
     {
         "Bereich":  "Ereignisse",
         "Pruefung":  "Systemfehler (24 h)",
         "Status":  "OK",
-        "Detail":  "3 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-Netvsc (2x)"
+        "Detail":  "4 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-Netvsc (2x)"
     }
 ]
