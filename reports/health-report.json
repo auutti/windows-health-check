@@ -15,7 +15,7 @@
         "Bereich":  "Updates",
         "Pruefung":  "Letztes Windows-Update",
         "Status":  "OK",
-        "Detail":  "KB5131079 vor 18 Tagen installiert"
+        "Detail":  "KB5131079 vor 25 Tagen installiert"
     },
     {
         "Bereich":  "Updates",
@@ -27,19 +27,19 @@
         "Bereich":  "Speicher",
         "Pruefung":  "Laufwerk C:",
         "Status":  "OK",
-        "Detail":  "17.5 % frei (26.3 GB)"
+        "Detail":  "19.8 % frei (29.7 GB)"
     },
     {
         "Bereich":  "Speicher",
         "Pruefung":  "Laufwerk D:",
         "Status":  "OK",
-        "Detail":  "99.9 % frei (219.9 GB)"
+        "Detail":  "98 % frei (147 GB)"
     },
     {
         "Bereich":  "Speicher",
         "Pruefung":  "Arbeitsspeicher",
         "Status":  "OK",
-        "Detail":  "84.2 % frei von 16 GB"
+        "Detail":  "83.6 % frei von 16 GB"
     },
     {
         "Bereich":  "Backup",
@@ -51,7 +51,7 @@
         "Bereich":  "Sicherheit",
         "Pruefung":  "Microsoft Defender",
         "Status":  "KRITISCH",
-        "Detail":  "Echtzeitschutz aus, Signaturen 6 Tage alt"
+        "Detail":  "Echtzeitschutz aus, Signaturen 0 Tage alt"
     },
     {
         "Bereich":  "Sicherheit",
@@ -81,18 +81,18 @@
         "Bereich":  "Sicherheit",
         "Pruefung":  "Lokale Administratoren",
         "Status":  "INFO",
-        "Detail":  "1: runnervmop6rv\\runneradmin"
+        "Detail":  "1: runnervmadfh8\\runneradmin"
     },
     {
         "Bereich":  "Dienste",
         "Pruefung":  "Automatische Dienste",
-        "Status":  "OK",
-        "Detail":  "Alle automatischen Dienste laufen"
+        "Status":  "WARNUNG",
+        "Detail":  "5 gestoppt: DPS, MSDTC, UALSVC, UsoSvc, cbdhsvc_d459a"
     },
     {
         "Bereich":  "Ereignisse",
         "Pruefung":  "Systemfehler (24 h)",
         "Status":  "OK",
-        "Detail":  "4 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-Netvsc (2x)"
+        "Detail":  "3 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-Netvsc (2x)"
     }
 ]
