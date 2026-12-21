@@ -14,8 +14,8 @@
     {
         "Bereich":  "Updates",
         "Pruefung":  "Letztes Windows-Update",
-        "Status":  "WARNUNG",
-        "Detail":  "KB5131079 vor 33 Tagen installiert"
+        "Status":  "OK",
+        "Detail":  "KB5134634 vor 12 Tagen installiert"
     },
     {
         "Bereich":  "Updates",
@@ -27,7 +27,7 @@
         "Bereich":  "Speicher",
         "Pruefung":  "Laufwerk C:",
         "Status":  "OK",
-        "Detail":  "17.6 % frei (26.3 GB)"
+        "Detail":  "16.6 % frei (24.9 GB)"
     },
     {
         "Bereich":  "Speicher",
@@ -39,7 +39,7 @@
         "Bereich":  "Speicher",
         "Pruefung":  "Arbeitsspeicher",
         "Status":  "OK",
-        "Detail":  "84.2 % frei von 16 GB"
+        "Detail":  "83.3 % frei von 16 GB"
     },
     {
         "Bereich":  "Backup",
@@ -81,18 +81,18 @@
         "Bereich":  "Sicherheit",
         "Pruefung":  "Lokale Administratoren",
         "Status":  "INFO",
-        "Detail":  "1: runnervm97w80\\runneradmin"
+        "Detail":  "1: runnervm8z2it\\runneradmin"
     },
     {
         "Bereich":  "Dienste",
         "Pruefung":  "Automatische Dienste",
-        "Status":  "OK",
-        "Detail":  "Alle automatischen Dienste laufen"
+        "Status":  "WARNUNG",
+        "Detail":  "1 gestoppt: docker"
     },
     {
         "Bereich":  "Ereignisse",
         "Pruefung":  "Systemfehler (24 h)",
         "Status":  "OK",
-        "Detail":  "2 Fehler, haeufigste Quelle: volmgr (1x)"
+        "Detail":  "9 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-VmSwitch (3x)"
     }
 ]
