@@ -15,7 +15,7 @@
         "Bereich":  "Updates",
         "Pruefung":  "Letztes Windows-Update",
         "Status":  "OK",
-        "Detail":  "KB5134634 vor 12 Tagen installiert"
+        "Detail":  "KB5134634 vor 19 Tagen installiert"
     },
     {
         "Bereich":  "Updates",
@@ -27,7 +27,7 @@
         "Bereich":  "Speicher",
         "Pruefung":  "Laufwerk C:",
         "Status":  "OK",
-        "Detail":  "16.6 % frei (24.9 GB)"
+        "Detail":  "16.5 % frei (24.7 GB)"
     },
     {
         "Bereich":  "Speicher",
@@ -39,7 +39,7 @@
         "Bereich":  "Speicher",
         "Pruefung":  "Arbeitsspeicher",
         "Status":  "OK",
-        "Detail":  "83.3 % frei von 16 GB"
+        "Detail":  "83.4 % frei von 16 GB"
     },
     {
         "Bereich":  "Backup",
@@ -86,13 +86,13 @@
     {
         "Bereich":  "Dienste",
         "Pruefung":  "Automatische Dienste",
-        "Status":  "WARNUNG",
-        "Detail":  "1 gestoppt: docker"
+        "Status":  "OK",
+        "Detail":  "Alle automatischen Dienste laufen"
     },
     {
         "Bereich":  "Ereignisse",
         "Pruefung":  "Systemfehler (24 h)",
         "Status":  "OK",
-        "Detail":  "9 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-VmSwitch (3x)"
+        "Detail":  "4 Fehler, haeufigste Quelle: Microsoft-Windows-Hyper-V-Netvsc (2x)"
     }
 ]
